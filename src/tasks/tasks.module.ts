@@ -10,7 +10,7 @@ import { TasksProcessor } from './tasks.processor.js';
   imports: [
     TypeOrmModule.forFeature([Task]),
     BullModule.registerQueue({
-      name: 'emails',
+      name: 'tasks',
      })],
   providers: [TasksService, TasksProcessor],
   controllers: [TasksController]
